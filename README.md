@@ -13,7 +13,7 @@
 
 ## Who uses it for what
 
-| | |
+| For | What it gives you |
 | --- | --- |
 | **Dealer websites** | A picture for every car in stock, before the photographer has been there. [Read the guide](https://github.com/vehicleimagery/vehicleimagery-sdk/blob/main/docs/dealer-websites.md) |
 | **Marketplaces** | One consistent image per model for search results and model pages |
