@@ -1,5 +1,12 @@
 # Vehicle Imagery
 
+<a href="https://vehicleimagery.com/documentation">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vehicleimagery/vehicleimagery/main/docs/banner-dark.webp">
+  <img src="https://raw.githubusercontent.com/vehicleimagery/vehicleimagery/main/docs/banner-light.webp" alt="A code change that removes &quot;Photo coming soon&quot; and adds the image of a Porsche 911 GT3 RS" width="1000">
+</picture>
+</a>
+
 **Car images through an API.** Name the brand, model and year, pick a factory paint color and a camera view, and get the picture back as PNG, WebP or AVIF. Every car has the same framing and the same light, so a page with fifty brands still looks like one catalog.
 
 [Website](https://vehicleimagery.com) · [Documentation](https://vehicleimagery.com/documentation) · [Vehicle coverage](https://vehicleimagery.com/coverage) · [Contact](https://vehicleimagery.com/contact)
@@ -25,6 +32,7 @@
 | Strapi | [strapi-plugin-vehicleimagery](https://github.com/vehicleimagery/strapi-plugin-vehicleimagery) |
 | Dify | [dify-plugin-vehicleimagery](https://github.com/vehicleimagery/dify-plugin-vehicleimagery) |
 | Postman | [Public workspace](https://www.postman.com/vehicleimagery) |
+| Python, PHP, Ruby, Go, C#, Java or curl | [car-image-api-examples](https://github.com/vehicleimagery/car-image-api-examples) |
 | Anything else | [OpenAPI description](https://api.vehicleimagery.com/api/openapi.json) |
 
 ## One request
