@@ -25,14 +25,17 @@
 | You work with | Use |
 | --- | --- |
 | TypeScript or JavaScript | [vehicleimagery-sdk](https://github.com/vehicleimagery/vehicleimagery-sdk) |
+| Python | [vehicleimagery-python](https://github.com/vehicleimagery/vehicleimagery-python) |
+| PHP | [vehicleimagery-php](https://github.com/vehicleimagery/vehicleimagery-php) |
+| Go | [vehicleimagery-go](https://github.com/vehicleimagery/vehicleimagery-go) |
 | Claude, Cursor or another AI assistant | [vehicleimagery-mcp](https://github.com/vehicleimagery/vehicleimagery-mcp) |
 | Claude Code | [vehicleimagery-plugin](https://github.com/vehicleimagery/vehicleimagery-plugin) and [vehicleimagery-skills](https://github.com/vehicleimagery/vehicleimagery-skills) |
 | n8n | [n8n-nodes-vehicleimagery](https://github.com/vehicleimagery/n8n-nodes-vehicleimagery) |
 | Node-RED | [node-red-vehicleimagery](https://github.com/vehicleimagery/node-red-vehicleimagery) |
 | Strapi | [strapi-plugin-vehicleimagery](https://github.com/vehicleimagery/strapi-plugin-vehicleimagery) |
-| Dify | [dify-plugin-vehicleimagery](https://github.com/vehicleimagery/dify-plugin-vehicleimagery) |
+| Dify | [Dify Marketplace](https://marketplace.dify.ai/plugins/vehicleimagery/vehicleimagery) ([source](https://github.com/vehicleimagery/dify-plugin-vehicleimagery)) |
 | Postman | [Public workspace](https://www.postman.com/vehicleimagery) |
-| Python, PHP, Ruby, Go, C#, Java or curl | [car-image-api-examples](https://github.com/vehicleimagery/car-image-api-examples) |
+| Ruby, C#, Java or curl | [car-image-api-examples](https://github.com/vehicleimagery/car-image-api-examples) |
 | Anything else | [OpenAPI description](https://api.vehicleimagery.com/api/openapi.json) |
 
 ## One request
